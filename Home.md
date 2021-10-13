@@ -1,13 +1,13 @@
 Welcome to the mxcolr wiki!
 
-[[ SCREENSHOTS ]]
-=================
+[[ [Screenshots](https://github.com/metaory/mxcolr/wiki/Screenshots) ]]
+=======================================================================
 
-[[ CONFIGURATIONS ]]
-====================
+[[ [CONFIGURATIONS](https://github.com/metaory/mxcolr/wiki/CONFIGURATIONS) ]]
+=============================================================================
 
-[[ HOWTOS ]]
-============
+[[ [HOWTOS](https://github.com/metaory/mxcolr/wiki/HOWTOS) ]]
+=============================================================
 
-[[ PLUGINS ]]
-=============
+[[ [PLUGINS](https://github.com/metaory/mxcolr/wiki/PLUGINS) ]]
+===============================================================
