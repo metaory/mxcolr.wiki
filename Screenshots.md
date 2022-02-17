@@ -3,7 +3,7 @@
 
 generate
 --------
-![generate 1.4](https://github.com/metaory/mxcolr/blob/master/assets/screenshots/gifcast_210915123230_generate.gif)
+![generate 1.9](./assets/screenshots/gifcast_220216100211.gif)
 
 update
 ------
