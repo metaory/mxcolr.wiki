@@ -3,7 +3,7 @@
 
 generate
 --------
-![generate 1.9](./assets/screenshots/gifcast_220216100211.gif)
+![generate 1.9](./assets/gifcast_220216100211.gif)
 
 update
 ------
